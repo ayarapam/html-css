@@ -1,31 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="formulario.css">
     <title>Document</title>
 </head>
 <body>
 
     <form id="formulario-tarefa">
 
-    <label for="titulo">Título da tarefa:</label>
-    <input id="titulo" name="titulo" type="text"
-        placeholder="Ex: Estudar Flexbox">
+        <label for="titulo">Título da tarefa:</label>
+        <input id="titulo" name="titulo" type="text"
+            placeholder="Ex: Estudar Flexbox">
 
-    <label for="descricao">Descrição:</label>
-    <textarea id="descricao" name="descricao"
-            placeholder="Detalhes..."></textarea>
+        <label for="descricao">Descrição:</label>
+        <textarea id="descricao" name="descricao"
+                placeholder="Detalhes..."></textarea>
 
-    <label for="prioridade">Prioridade:</label>
-    <select id="prioridade" name="prioridade">
-        <option value="alta">Alta</option>
-        <option value="media">Média</option>
-        <option value="baixa">Baixa</option>
-    </select>
+        <label for="prioridade">Prioridade:</label>
+        <select id="prioridade" name="prioridade">
+            <option value="alta">Alta</option>
+            <option value="media">Média</option>
+            <option value="baixa">Baixa</option>
+        </select>
 
-    <button type="submit">Adicionar tarefa</button>
-    <button type="reset">Limpar</button>
+        <button id="btn-adicionar" type="submit">Adicionar tarefa</button>
+        <button type="reset">Limpar</button>
 
     </form>
 
