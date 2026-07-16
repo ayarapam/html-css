@@ -1,0 +1,23 @@
+/* Reset de estilos padrão do navegador */
+input, textarea, select {
+  width: 100%;
+  padding: 10px 14px;
+  background-color: #1B2A3B;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;  /* remove o contorno padrão */
+}
+
+/* Botão principal */
+#btn-adicionar {
+  background-color: #F5A623;
+  color: #0D1B2A;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;  /* mãozinha ao passar o mouse */
+}

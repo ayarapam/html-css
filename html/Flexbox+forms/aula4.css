@@ -1,0 +1,26 @@
+/* Centralizar com Flexbox */
+.container {
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+
+}
+/* Pronto! */
+
+/* mudar a cor */
+
+#div_a{
+    background-color: rgb(202, 8, 137);
+    font-size: 16px;
+}
+
+#div_b{
+    background-color: rgb(131, 4, 131);
+    font-size: 32px;
+}
+
+#div_c{
+    background-color: rgb(4, 34, 204);
+    font-size: 42px;
+}

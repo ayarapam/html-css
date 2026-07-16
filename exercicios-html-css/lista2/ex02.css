@@ -1,0 +1,31 @@
+#lista{
+    list-style: none;
+    background: #eee;
+    padding: 0;
+}
+
+.card{
+    background: #1b5e9a;
+    color: white;
+    border: 1px solid #0d3b6e
+}
+
+.card-a{
+    padding: none;
+    margin: none;
+}
+
+.card-b{
+    padding: 16px 24px;
+    margin: 0;
+}
+
+.card-c{
+    padding: 16px 24px;
+    margin-bottom: 12px;
+}
+
+.card-d{
+    padding-top: 8px;
+    margin-bottom: 12px;
+}
