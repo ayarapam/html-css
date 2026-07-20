@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TaskFlow</title>
+</head>
+<body>
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Gerenciador de tarefas</p>
+    </header>
+
+    <main>
+        <section id="formulario">
+            
+            <input id="input-tarefa" type="text" placeholder="Nova tarefa..." required>
+
+            <select name="sel-prioridade" id="sel-prioridade">
+                <option value="alta">Alta</option>
+                <option value="media">Média</option>
+                <option value="baixa">Baixa</option>
+            </select>
+
+            <button id="btn-adicionar" type="button">Adicionar</button>
+
+        </section>
+
+        <section id="lista-section">
+            <ul id="lista-tarefas">
+                <li class="tarefa baixa">Assistir</li>
+                <li class="tarefa media">Correr</li>
+                <li class="tarefa concluida">Estudar</li>
+                <li class="tarefa alta" >Dormir</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        TaskFlow © 2026 — Ayara Dantas
+    </footer>
+</body>
+</html>

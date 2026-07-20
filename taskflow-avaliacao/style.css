@@ -1,0 +1,105 @@
+* { box-sizing: border-box; 
+    margin: 0; 
+    padding: 0;}
+
+body{
+    background-color: #451531;
+    color: #64b7cc;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    padding: 20px;    
+}
+
+h1{
+    color: #ff3877;
+}
+
+input, select{
+    background: #b3093f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+button{
+    background: #b3093f;
+    color: #a5befa;
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+header{
+    padding: 10px;
+    border-bottom: 2px solid #ff3877;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto 20px auto;
+    max-width: 500px;
+    flex-direction: column;
+    align-items: center;
+}
+
+main{
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+
+.tarefa{
+    padding: 10px;
+    border-left: 10px;
+    border-radius: 10px;
+    list-style: none;
+    padding-left: 20px;
+}
+
+#lista-tarefa{
+    gap: 20px;
+}
+
+.tarefa.concluida{
+    opacity: 40%;
+    text-decoration: line-through;
+}
+
+.tarefa.alta {
+    border-left: 1px solid red;
+}
+
+.tarefa.media {
+    border-left: 1px solid #ffa500; 
+}
+
+.tarefa.baixa {
+    border-left: 1px solid #2ecc71;
+}
+
+#formulario{
+    display: flex;
+    gap: 10px;
+}
+
+#input-tarefa{
+    flex: 1;
+}
+
+#input-tarefa::placeholder{
+    color: #ff3877;
+}
+
+#lista-tarefas{
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+footer{
+    text-align: center;
+    color: #ff3877;
+    opacity: 30%;
+    margin-top: 50px;
+}
