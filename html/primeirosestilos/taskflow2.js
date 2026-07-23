@@ -44,12 +44,19 @@ function adicionarTarefa() {
  
 // ── Limpar o campo após adicionar ────────────────────
     inputTarefa.value = '';
-    // ── Devolver o foco ao input para o usuário digitar a próxima tarefa sem clicar no campo ─────────────
+// ── Devolver o foco ao input para o usuário digitar a próxima tarefa sem clicar no campo ─────────────
     inputTarefa.focus();
 }
 
 // ── Event listener no botão Adicionar ────────────────────
 btnAdicionar.addEventListener('click', adicionarTarefa);
+
+// ── Event listener para a tecla Enter no input ───────────
+inputTarefa.addEventListener('keydown', (event)=> {
+    if (event.key === 'Enter') {
+        adicionarTarefa();
+    }
+});
 
 // ── Event delegation na lista (deletar + concluir) ───────
 listaTarefas.addEventListener('click', function(event) {
