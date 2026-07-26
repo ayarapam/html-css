@@ -28,6 +28,33 @@ main{
     margin-top: 50px;
 }
 
+#controles{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+#contadores{
+    display: flex;
+    gap: 10px;
+    color: #dc8079;
+}
+
+#filtros{
+    display: flex;
+    gap: 5px;
+    
+}
+
+.btn-filtro{
+    border: none;
+    padding: 5px;
+    border-radius: 8px;
+    background-color: #94a3b8;
+    color: #eddee0;
+}
+
 #lista-tarefas{
     margin: 20px;
     flex-direction: column;
@@ -67,14 +94,12 @@ input{
     background-color: #eddee0;
 }
 
-
-#btn-adicionar{
+#btn-adicionar, #sel-prioridade{
     border: none;
     padding: 10px;
     border-radius: 10px;
     background-color: #eddee0;
     color: #03627e;
-    flex-shrink: 0;
 }
 
 .btn-deletar{

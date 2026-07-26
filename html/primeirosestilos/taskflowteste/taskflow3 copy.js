@@ -53,6 +53,7 @@ function adicionarTarefa() {
 
     //salvar no localstorage
     localStorage.setItem("tarefas", JSON.stringify(tarefas));
+    
 }
 
 
@@ -100,8 +101,7 @@ function carregarTarefas(){
     //Buscar dados do localStorage
     const tarefasSalvas = localStorage.getItem("tarefas");
 
-    tarefas = JSON.parse(tarefasSalvas);
-
+    tarefas = JSON.parse(tarefasSalvas) || []
     // percorre oque tive dentro da array
     for (const tarefa of tarefas) {
     const novoItem = criarElementoTarefa(tarefa.texto);
