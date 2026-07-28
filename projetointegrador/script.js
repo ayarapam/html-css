@@ -4,6 +4,7 @@
 const inputTarefa = document.querySelector('#input-tarefa');
 const btnAdicionar = document.querySelector('#btn-adicionar');
 const listaTarefas = document.querySelector('#lista-tarefas');
+const selPrioridade = document.querySelector('#sel-prioridade');
 
 // ══════════════════════════════════════════════════════
 // 2. ESTADO DA APLICAÇÃO
@@ -67,10 +68,12 @@ function obterTarefasFiltradas (){
 }
 
 // ── Função que cria o elemento lista completo ────────────────
-function criarElementoTarefa(texto) {
+function criarElementoTarefa(texto, prioridade) {
     // 1. Criar o li = base da lista
     const li = document.createElement('li');
     li.classList.add('tarefa');
+    //para impor classe de prioridade
+    li.classList.add(prioridade); // alta, media ou baixa
 
     // 2. Criar o span com o texto da tarefa
     const span = document.createElement('span');
@@ -98,7 +101,7 @@ function renderizarTarefas(){
     // Percorre cada objeto que está no array tarefas.
     for (const tarefa of filtradas){
         //Chama a função criarElementoTarefa() para criar um <li> com o texto da tarefa.
-        const li = criarElementoTarefa(tarefa.texto);
+        const li = criarElementoTarefa(tarefa.texto, tarefa.prioridade); //com prioridade
         //se concluida salva tambem sua condição
         if (tarefa.concluida) {
         li.classList.add("concluida");
@@ -125,6 +128,7 @@ function adicionarTarefa() {
     // Salvar no array com sua condição não concluida para depois concluir
     tarefas.push({
     texto: texto,
+    prioridade: selPrioridade.value,
     concluida: false
     });
 
@@ -209,4 +213,3 @@ for (const btn of botoesFiltro) {
 // ══════════════════════════════════════════════════════
 carregarTarefas();
 renderizarTarefas();
-atualizarContadores();

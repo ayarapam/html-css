@@ -72,10 +72,22 @@ main{
     margin-bottom: 8px;
     border-radius: 10px;
     list-style: none;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.alta {
+    border-left: 5px solid #f35757;
+    color: #f35757;
+}
+
+.media {
+    border-left: 5px solid #ffff66;
+}
+
+.baixa {
+    border-left: 5px solid #1fff80;
 }
 
 #formulario{
